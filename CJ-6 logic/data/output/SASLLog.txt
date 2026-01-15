@@ -1,0 +1,20 @@
+[CJ-6 INFO]: Initializing...
+[CJ-6 INFO]: Path to module: C:\Xplane12.4.0/Aircraft/CJ-6_afl/plugins/CJ-6 logic/data/modules/main.lua
+[CJ-6 INFO]: Loading module...
+[CJ-6 INFO]: [LUA]: loading	module
+[CJ-6 INFO]: [LUA]: loading	hangkongshizhong
+[CJ-6 INFO]: [LUA]: loading	dianliudianyabiao
+[CJ-6 INFO]: [LUA]: loading	fadongjiyibiaodianmen
+[CJ-6 INFO]: [LUA]: loading	tuoluoluopan_dipingyidianmen
+[CJ-6 INFO]: [LUA]: loading	zhuanwanyidianmen
+[CJ-6 INFO]: [LUA]: loading	chadongshache
+[CJ-6 INFO]: [LUA]: loading	qidongdianmen
+[CJ-6 INFO]: [LUA]: loading	zhuyoujitong
+[CJ-6 INFO]: [LUA]: loading	fuel_select
+[CJ-6 INFO]: [LUA]: loading	tiaozhengpianzhishideng
+[CJ-6 INFO]: [LUA]: loading	qiluojiaxinhaodengdianmen
+[CJ-6 INFO]: [LUA]: loading	qitadianmen
+[CJ-6 INFO]: Module loaded
+[CJ-6 WARN]: Enable/disable aircraft 3D panel usage explicitly (sasl.options.setAircraftPanelRendering)
+[CJ-6 WARN]: Enable/disable 3D rendering explicitly (sasl.options.set3DRendering)
+[CJ-6 WARN]: Enable/disable interactivity option explicitly (sasl.options.setInteractivity)
